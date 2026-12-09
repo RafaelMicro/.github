@@ -27,4 +27,5 @@ to help developers accelerate product development and integrate our solutions wi
 ## More from Rafael Micro
 
 - [Rafael Micro Website](https://www.rafaelmicro.com)
+- [Developer Documentation](https://rafaelmicro.github.io/rafael-sdk-docs/)
 - [Developer Support](https://www.rafaelmicro.com/contact)
